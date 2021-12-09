@@ -7,7 +7,7 @@ The narrowest path I would use would be 48 QUs.
 
 2. How wide is the standard path?
 
-The standard path I would use would be 176 QUs.
+The standard path I would use would be ~176 QUs.
 
 3. How wide are standard doorways?
 
@@ -35,11 +35,11 @@ One stair step is 8 QUs high.
 
 9. How steep of a walkable ramp do you want to use?
    
-A walkable ramp is about 7-15 degrees.
+A walkable ramp is about 7-15 degrees. Any higher is used SPARINGLY.
 
 10. How tall are ceilings in a basic hallway / room?
    
-A small room would be 192 QUs tall.
+A basic room would be 192 QUs tall.
 
 11. How tall are ceilings in a confined hallway / small room?
    
@@ -51,7 +51,7 @@ A short hallway would be 224 QUs long.
 
 13. How long is a long hallway / big room?
    
-A long hallway/big room would be
+A long hallway/big room would be 560 QUs long.
 
 # Metrics Tests
 
@@ -79,7 +79,7 @@ The Zombie(s) may be a long-ranged monster, but given their low hitpoints to inc
 
 ### Scrag
 
-The Scrag is another long-ranged mopnster that has the ability to fly. It can hover over gaps and large open areas. Given this, they can attack from above. One by itself can be a bit of trouble, so even just a few can make for a deadly encounter. They also have slightly more health than the Zombies and have smooth maneuvers to dodge your shots, so they shouldn't be in as many numbers as the Zombies or else it may be a bit overkill.
+The Scrag is another long-ranged monster that has the ability to fly. It can hover over gaps and large open areas. Given this, they can attack from above. One by itself can be a bit of trouble, so even just a few can make for a deadly encounter. They also have slightly more health than the Zombies and have smooth maneuvers to dodge your shots, so they shouldn't be in as many numbers as the Zombies or else it may be a bit overkill.
 
 ![ScragTest](https://github.com/TanisXBlas/The-Temple-Repo/blob/main/Images/ScragTest.png?raw=true)
 
