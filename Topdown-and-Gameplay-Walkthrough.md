@@ -1,4 +1,4 @@
-This page is meant to display two areas presented in the [bubble diagram](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Areas-and-Bubble-Diagram). I decided to flesh out "The Mountain Path" and "Main Hall".
+This page is meant to display two areas presented in the [bubble diagram](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Areas-and-Bubble-Diagram). I decided to flesh out "The Mountain Path".
 
 # The Mountain Path
 ![MountainPath](https://github.com/TanisXBlas/The-Temple-Repo/blob/main/Images/Mountain%20Path.png?raw=true)
@@ -12,5 +12,3 @@ This page is meant to display two areas presented in the [bubble diagram](https:
 7. A zombie guards a button outside. Defeat them and press the button to receive a prompt informing you a gate has opened.
 8. Return to the path and continue up the mountain to enter the next area.
 9. There is a secret up stairs, which is blocked off. A switch is found somewhere in the level to clear the way. Entering this area gives you some armor and ammunition.
-
-# Main Hall
