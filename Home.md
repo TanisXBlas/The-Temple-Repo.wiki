@@ -9,7 +9,7 @@ Welcome to the The-Temple-Repo wiki! Below you can find more information on "The
 * [Lighting and Textures](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Lighting-and-Textures)
 * [Metrics and Enemy Test Level](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Metrics-and-Enemy-Test-Level)
 * [Playtesting I](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Playtesting-I)
-* [Playtesting II](
+* [Playtesting II](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Playtesting-II)
 * [Theme](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Theme)
 * [Topdown and Gameplay Walkthrough](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Topdown-and-Gameplay-Walkthrough)
 
