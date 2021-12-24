@@ -18,4 +18,4 @@ I was working out quite a few issues this week testing out different map designs
 
 In this video, I play through the level and show what I've made thus far.
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=yTLKd9Dbn-0)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=yTLKd9Dbn-0)](https://youtu.be/yTLKd9Dbn-0)
