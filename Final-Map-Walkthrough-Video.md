@@ -4,4 +4,4 @@ I completed the singleplayer map in its entirety. You can download and play this
 
 # Video
 
-![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=oWhcBoUgKOk)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=oWhcBoUgKOk)] (https://yt-embed.herokuapp.com/embed?v=oWhcBoUgKOk)
