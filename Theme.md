@@ -18,4 +18,5 @@ The player has to enter the temple and destroy the rift in order to stop the mon
 ### Who’s really in control here?
 The monsters and demons are the ones in charge of not only this temple, but also the rest of the world.
 
-![Custom Wad](https://github.com/TanisXBlas/Quake-Single-Player/blob/main/Images/CustomWad.png?raw=true)
+### What is the aesthetic of the world?
+I want to go for washed out and dark colors. I want the player to be able to feel the cold of this level and note the effects it has had on buildings and structures.
