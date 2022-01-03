@@ -1,4 +1,4 @@
-This page is meant to display two areas presented in the [bubble diagram](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Areas-and-Bubble-Diagram). I decided to flesh out "The Mountain Path".
+This page is meant to display one area presented in the [bubble diagram](https://github.com/TanisXBlas/The-Temple-Repo/wiki/Areas-and-Bubble-Diagram). I decided to flesh out "The Mountain Path". This walkthrough is meant to serve as a base for the area. The final iteration of the level will change according to feedback and playtests.
 
 # The Mountain Path
 ![MountainPath](https://github.com/TanisXBlas/The-Temple-Repo/blob/main/Images/Mountain%20Path.png?raw=true)
