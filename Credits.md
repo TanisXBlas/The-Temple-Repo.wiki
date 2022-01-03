@@ -6,4 +6,4 @@ I gathered WADs and picked out certain textures to use in my own WAD. The WADs I
 1. 
 
 # Custome WAD
-![Custom Wad](https://github.com/TanisXBlas/Quake-Single-Player/blob/main/Images/CustomWad.png?raw=true)
+![Custom Wad](https://github.com/TanisXBlas/The-Temple-Repo/blob/main/Images/CustomWad.png?raw=true)
